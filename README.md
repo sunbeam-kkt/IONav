@@ -1,7 +1,5 @@
 # IONav: Evidence-Guided Decision Coordination for Indoor 3D Aerial Object-Goal Navigation
 
-Chenglong Xu, Xun Yang, Xuejie Yang, and Yuxin Hou
-
 IONav uses successive RGB-D observations to decide when an indoor aerial agent should move closer to a target, turn after a stalled approach, or stop. A depth camera measures the visible surface of an object. IONav uses those measurements to estimate the distance to the reference point that determines whether the agent has arrived.
 
 On the iTHOR **18/4** and **14/8** splits, IONav succeeds on **574/600 (95.67%)** and **530/600 (88.33%)** Unseen tasks, respectively. The [main results](#main-results) and [efficiency benchmarks](#efficiency-benchmarks) come from separate evaluations.
